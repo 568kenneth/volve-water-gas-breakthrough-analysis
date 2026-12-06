@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Raw data: download it yourself from the source (see data/README.md)
+data/*.xlsx
+data/*.csv
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+.vscode/

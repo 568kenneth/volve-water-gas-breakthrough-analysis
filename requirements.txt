@@ -1,0 +1,6 @@
+# Libraries used by notebooks/Volve_Water_Gas_Breakthrough_Analysis.ipynb
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+openpyxl>=3.1      # needed by pandas to read the .xlsx file
+jupyterlab>=4.0
