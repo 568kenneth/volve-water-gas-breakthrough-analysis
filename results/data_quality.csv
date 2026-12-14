@@ -1,0 +1,3 @@
+well,rows,first_date,last_date,duplicate_dates,calendar_gaps_over_1_day,longest_gap_days,days_with_no_oil,days_under_12_on_stream_hours,negative_water_values,missing_wellhead_pressure
+15/9-F-12,3056,2008-02-12,2016-09-17,0,46,12,220,328,2,0
+15/9-F-14,3056,2008-02-12,2016-09-17,0,46,12,333,419,2,0
