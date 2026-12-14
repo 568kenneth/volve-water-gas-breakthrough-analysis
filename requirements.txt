@@ -1,0 +1,7 @@
+# Libraries used by notebooks/01_volve_data_cleaning_and_audit.ipynb
+# and notebooks/02_volve_water_gas_breakthrough_analysis.ipynb
+numpy>=1.24
+pandas>=2.2        # Notebook 2 uses groupby.apply(include_groups=False), added in pandas 2.2
+matplotlib>=3.7
+openpyxl>=3.1      # needed by pandas to read the .xlsx file
+jupyterlab>=4.0    # also provides IPython, used for Markdown display in the notebooks
